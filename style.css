@@ -1,0 +1,120 @@
+/* Animated Background */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1c1c1c);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+/* Background Animation */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Floating Calculator */
+.calculator {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(25px);
+    padding: 30px;
+    border-radius: 25px;
+    width: 340px;
+    animation: float 4s ease-in-out infinite;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.6),
+        0 0 25px rgba(0,255,255,0.3);
+}
+
+/* Floating effect */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Display Styling */
+#display {
+    width: 100%;
+    height: 75px;
+    font-size: 30px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    color: #fff;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+        inset 0 5px 10px rgba(0,0,0,0.6),
+        inset 0 -3px 5px rgba(255,255,255,0.1);
+}
+
+/* Button Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Button Base Style */
+button {
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 18px;
+    border: none;
+    cursor: pointer;
+    color: white;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    box-shadow:
+        0 6px 15px rgba(0,0,0,0.5),
+        inset 0 -3px 5px rgba(0,0,0,0.4),
+        inset 0 3px 5px rgba(255,255,255,0.1);
+
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover Glow Effect */
+button:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.7),
+        0 0 20px rgba(0,255,255,0.8);
+}
+
+/* Click Effect */
+button:active {
+    transform: scale(0.92);
+    box-shadow:
+        inset 0 4px 10px rgba(0,0,0,0.8);
+}
+
+/* Equal Button Special Style */
+.equal {
+    grid-column: span 2;
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    box-shadow:
+        0 5px 20px rgba(255, 81, 47, 0.7);
+}
+
+/* Clear Button */
+.clear {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+/* Delete Button */
+.delete {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
